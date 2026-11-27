@@ -1,0 +1,6 @@
+# Copy to .dev.vars for local development (`npm run dev` / `npm test`).
+# In production, set these as Cloudflare Workers Secrets (never commit real secrets).
+# Leave either empty to completely disable the hidden admin console.
+
+ADMIN_PATH=/_panel-dev-9x2k
+ADMIN_PASSWORD=change-me-strong-password
